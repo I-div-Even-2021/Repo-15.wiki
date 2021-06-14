@@ -1,0 +1,20 @@
+##Functions 
+1.Move in uneven surfaces.
+2.Alert when object is detected.
+3.Switching on light during night.
+4.Sense the object.
+6.Receive signals.
+7.Find the possible ways.
+8.Carry load.
+9.Signal when object is detected.
+10.Movement of wheels.
+11.Controlling.
+
+##Function tree
+|Handeling|Detecting|Indicating|
+|---------|---------|----------|
+Controlling|Sense the object|Alert when object is detected|
+Move in uneven surfaces|Avoid the object|Switching on light during night|
+Find the possible way|Receive signal|Signal when object declared|
+Carry load||
+Movement of wheels||
